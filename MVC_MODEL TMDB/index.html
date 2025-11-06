@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Fetch TMDB Api</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header class="main-header">
+  <div class="nav-container">
+    <button class="burger" id="burger">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+
+    <nav class="nav-bar" id="nav-bar">
+      <a href="#home">Accueil</a>
+      <a href="#series">Séries</a>
+      <a href="#movies">Films</a>
+      <a href="#favorites">Ma Liste</a>
+      <button id="toggle-search" class="search-icon">🔍</button>
+    </nav>
+  </div>
+
+  <div id="search-container" class="search-container hidden">
+    <input type="text" id="search-input" placeholder="Rechercher un film ou série..." aria-label="search-input">
+  </div>
+</header>
+
+
+
+
+  <h2 id="movies">Popular Movies</h2>  <!-- <- ID corrigé -->
+  <div id="gallery" class="gallery"></div>
+
+  <h2 id="series">Popular Series</h2>
+  <div id="series-gallery" class="gallery"></div>
+
+
+  <h2 id="favorites">My Favorites</h2>
+  <div id="favorites-list" class="gallery"></div>
+
+  
+<!-- Modal -->
+<div id="movie-modal" class="modal hidden">
+  <div class="modal-content">
+    <span id="close-modal" class="close-btn">&times;</span>
+    <div id="modal-body"></div>
+  </div>
+</div>
+ 
+
+ <script type="module" src="./src/app.js"></script>
+</body>
+</html>
